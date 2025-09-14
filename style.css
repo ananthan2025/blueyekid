@@ -1,0 +1,37 @@
+H1{
+    color: rgb(255,0,0);
+}
+
+#ab{
+    
+    font-style: italic;
+    font-family:sans-serif;
+       /* background-color: rgb(255, 255, 255); */
+       padding-left: 20px;
+       text-align: justify;
+}
+body{
+            /* background-image: url('img1.png.jpg'); */
+            height: 100vh;
+            background-size: cover;
+           /* text-align: center; */
+            }
+.navbar ul{
+list-style-type: none;
+background-color: #000;
+overflow: hidden;
+}
+.navbar a{
+    color: #00ccff;
+    text-decoration: none;
+    padding: 20px;
+    display: block;
+    text-align: end;
+}
+.navbar a:hover{
+    background-color: bisque
+
+}
+.navbar li{
+    float:right;
+}
